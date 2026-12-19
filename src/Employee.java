@@ -7,12 +7,10 @@ public class Employee {
     private String lastName;
     private double salary;
 
-    // Default constructor
     public Employee() {
         id = idGenerator++;
     }
 
-    // Parameterized constructor
     public Employee(String firstName, String lastName, double salary) {
         id = idGenerator++;
         this.firstName = firstName;
@@ -20,7 +18,6 @@ public class Employee {
         this.salary = salary;
     }
 
-    // Getters
     public int getId() {
         return id;
     }
